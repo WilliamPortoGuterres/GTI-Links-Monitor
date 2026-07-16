@@ -1,0 +1,26 @@
+# build do PyInstaller
+build/
+dist/
+*.spec
+
+# ícone gerado pelo criar_icone.py (o build.py refaz sozinho se faltar)
+icone.ico
+
+# dados de uso — podem conter tokens de API nos headers dos monitores
+monitores.json
+monitores.json.tmp
+monitores.json.invalido
+historico.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# editores / sistema
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
